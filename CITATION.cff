@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite both the published article and the Zenodo deposit."
+title: "Closing a data gap with an official-channel data request: a six-source audit of Qatar's road infrastructure, vehicle imports, and congestion outcomes, 2015-2026"
+abstract: "Datasets, derived analysis tables, change-point detection code, and figure-generation scripts that accompany the Cambridge Data & Policy manuscript on the Qatar transportation audit 2015-2026. Includes PSA Foreign Trade microdata aggregates received via National Planning Council Request #318 (with NPC agreement), UN Comtrade cross-validation series, twelve yearly OpenStreetMap bounding-box snapshots of Doha, eighteen PSA Qatar Monthly Statistics bulletin extractions, and TomTom Traffic Index records."
+authors:
+  - family-names: "Ghorbani"
+    given-names: "Aras"
+    affiliation: "Independent Researcher, Doha, Qatar"
+version: "1.0"
+date-released: "2026-06-23"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20739091"
+    description: "Zenodo deposit DOI"
+keywords:
+  - Qatar
+  - transportation
+  - traffic
+  - urban planning
+  - policy research
+  - data and policy
+  - reproducible research
+  - OpenStreetMap
+  - PSA Foreign Trade microdata
+  - vehicle imports
+  - change-point detection
+  - TomTom Traffic Index
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+repository-code: "https://github.com/arasghorbani9090-web/qatar-transport-audit-2026"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Ghorbani"
+      given-names: "Aras"
+  title: "Closing a data gap with an official-channel data request: a six-source audit of Qatar's road infrastructure, vehicle imports, and congestion outcomes, 2015-2026"
+  journal: "Data & Policy"
+  year: 2026
+  doi: "10.5281/zenodo.20739091"
+  publisher:
+    name: "Cambridge University Press"

@@ -1,0 +1,4 @@
+year,months_observed_of_12,new_vehicles_total_yearly_sum,cancelled_total,exported_total,lost_damaged_total,retired_vehicles_yearly_sum,net_change_estimated,estimated_fleet_stock_end_year,source_methodology_note,retrieved_date
+2022,"(measured stock, not summed flows)",,,,,,,1832773,Baseline anchor: total_registered_vehicles end-2022 from data.gov.qa registrations dataset.,2026-05-12
+2023,12,82638,25595,21099,56676,103370,-20732,1812041,"FLOW-based estimate. Baseline 1,832,773 (end-2022, data.gov.qa). Net change = new (82,638) - retired (103,370). 12/12 months observed. NOT a measured stock — true value requires census.",2026-05-12
+2024,6,45723,15508,15153,57290,87951,-42228,,"PARTIAL YEAR (6/12 months observed). New registered = 45,723, retired = 87,951 (sum of cancel+export+lost/damaged). No fleet-stock estimate for partial year; would over-/under-state. For 2024 full-year estimate, would need months 7-12.",2026-05-12

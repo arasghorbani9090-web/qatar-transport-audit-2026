@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+*.egg
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local-only editorial drafts not part of the public repository
+TODO_AUTHOR.md
+PAPER_DRAFT_*.md
+PAPER_SKELETON*.md
+EDITORIAL_*.md
+INTERNAL_*.md
+
+# OSM .graphml snapshots — distributed via the Zenodo deposit
+# (uncomment if you also stage them locally for development)
+# data/historical_library/graphs/*.graphml
+
+# Generated PDFs (kept under paper/, ignore stray copies elsewhere)
+/manuscript.pdf
+/*.aux
+/*.log
+/*.out
+
+# Local notebook checkpoints and scratch
+notebooks/
+scratch/
+tmp/
